@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:id="@+id/file" android:title="@string/open_file" />
+    <item android:id="@+id/subtitle" android:title="@string/add_subtitle" />
+    <item android:id="@+id/reload" android:title="@string/reload" />
+    <item android:id="@+id/convert" android:title="@string/force_convert" />
+    <item android:id="@+id/hevc" android:checkable="true" android:title="@string/tv_hevc" />
+    <item android:id="@+id/av1" android:checkable="true" android:title="@string/tv_av1" />
+</menu>

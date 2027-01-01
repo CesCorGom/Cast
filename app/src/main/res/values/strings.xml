@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">CastTodo</string>
+    <string name="address_hint">Buscar o escribir dirección</string>
+    <string name="more">Más opciones</string>
+    <string name="find_videos">Buscar videos</string>
+    <plurals name="videos">
+        <item quantity="one">%d video</item>
+        <item quantity="many">%d videos</item>
+        <item quantity="other">%d videos</item>
+    </plurals>
+    <string name="choose_video">Elige un video</string>
+    <string name="no_videos">No hay videos detectados</string>
+    <string name="no_videos_help">Dale play al video en la página y vuelve a tocar el botón. Los sitios con protección, como YouTube o Netflix, no se pueden enviar desde aquí.</string>
+    <string name="open_file">Abrir archivo del celular</string>
+    <string name="add_subtitle">Agregar subtítulos</string>
+    <string name="reload">Recargar página</string>
+    <string name="force_convert">Convertir este video</string>
+    <string name="tv_hevc">Mi TV reproduce HEVC (H.265)</string>
+    <string name="tv_av1">Mi TV reproduce AV1</string>
+    <string name="choose_audio">Elige el audio</string>
+    <string name="choose_tv">Elige tu TV</string>
+    <string name="tv_failed">No se pudo conectar con la TV</string>
+    <string name="no_wifi">Conecta el celular a la misma red Wi-Fi que la TV</string>
+    <string name="analyzing">Analizando el video…</string>
+    <string name="adapting">Adaptando el video…</string>
+    <string name="converting">Convirtiendo el video…</string>
+    <string name="mode_direct">En la TV, sin convertir</string>
+    <string name="mode_adapted">En la TV, imagen original adaptada</string>
+    <string name="mode_converted">En la TV, convertido a H.264</string>
+    <string name="cant_read">No se pudo leer el video</string>
+    <string name="file_unreadable">No se pudo abrir el archivo. Si está en la nube, descárgalo primero.</string>
+    <string name="conversion_failed">No se pudo convertir el video</string>
+    <string name="conversion_cut">La conversión se interrumpió. Revisa el espacio libre.</string>
+    <string name="tv_rejected">La TV no pudo reproducirlo</string>
+    <string name="offer_conversion">¿Convertirlo en el celular e intentar de nuevo? Gasta más batería.</string>
+    <string name="convert">Convertir</string>
+    <string name="subtitle_ok">Subtítulos agregados</string>
+    <string name="subtitle_bad">Ese archivo no es un subtítulo SRT o VTT</string>
+    <string name="position">Posición del video</string>
+    <string name="time">%1$s / %2$s</string>
+    <string name="play">Reproducir</string>
+    <string name="pause">Pausar</string>
+    <string name="stop">Detener</string>
+    <string name="back10">Retroceder 10 segundos</string>
+    <string name="fwd30">Adelantar 30 segundos</string>
+    <string name="channel">Transmisión a la TV</string>
+    <string name="streaming">Transmitiendo a la TV</string>
+</resources>
